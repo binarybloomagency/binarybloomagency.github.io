@@ -157,7 +157,7 @@
   padding-right: .2rem;
   user-select: none;
 }
-.bb-logo .b1 { color: #BDB5AD; }                 /* gray B */
+.bb-logo .b1 { color: #BDB5AD; }               /* gray B */
 .bb-logo .b2 { color: #4F6EF7; margin-left: -.42em; position: relative; top: .1em; }  /* blue B, overlaps the first */
 </style>
 </head>
@@ -518,6 +518,13 @@ model.fit(<br>
         <label class="block mb-5">
           <span class="font-mono text-xs text-teal-dim">&gt; email</span>
           <input required name="email" type="email" placeholder="you@company.com"
+            class="field-input mt-2 w-full bg-navy-800/70 border border-white/10 rounded-lg px-4 py-3 text-white placeholder:text-navy-500 outline-none transition-shadow">
+        </label>
+
+        <!-- Phone Number Field Added -->
+        <label class="block mb-5">
+          <span class="font-mono text-xs text-teal-dim">&gt; phone (optional)</span>
+          <input name="phone" type="tel" placeholder="+961 XX XXX XXX"
             class="field-input mt-2 w-full bg-navy-800/70 border border-white/10 rounded-lg px-4 py-3 text-white placeholder:text-navy-500 outline-none transition-shadow">
         </label>
 
