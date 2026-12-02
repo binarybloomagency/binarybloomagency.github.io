@@ -390,10 +390,9 @@
 
     try {
       const res = await fetch('https://api.web3forms.com/submit', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-        body: JSON.stringify(data)
-      });
+  method: 'POST',
+  body: new FormData(courseForm)
+});
       const result = await res.json();
       if (!result.success) throw new Error(result.message || 'failed');
 
